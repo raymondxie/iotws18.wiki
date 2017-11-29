@@ -5,6 +5,7 @@ After a successful year of running IoT Workshop based on Arduino/NodeMCU devices
 We will utilize Wio-Node (or Wio-Link) devices which is the popular ESP8266 chip with Grove connector, so it will simplify the wiring for us, and we can really focus on building out the functional use scenarios.
 
 ## Diagram
+![diagram](https://github.com/raymondxie/iotws18/blob/master/images/diagram.png)
 
 ## Setup
 1. NodeJS
