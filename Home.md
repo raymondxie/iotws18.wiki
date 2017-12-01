@@ -16,9 +16,14 @@ The following overall diagram explains how all the pieces come together for IoT 
 
 ## Setup
 1. NodeJS
+
 Download NodeJS for your computer platform at: [https://nodejs.org/en/download/](https://nodejs.org/en/download/)
 
 2. Device Setup
+
+Follow this setup instruction: [Getting started with Wio Node ](http://wiki.seeed.cc/Wio_Node/#get-started)
+to use your mobile phone app to perform "read"/"write" with Wio board.
+
 3. IoTCS Setup
 
 ## Experiments
