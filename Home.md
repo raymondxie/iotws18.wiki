@@ -15,16 +15,16 @@ The following overall diagram explains how all the pieces come together for IoT 
 4. On computer, NodeJS program (IoTCS client) communicates with Oracle IoTCS, to record sensor data or receive control command.
 
 ## Setup
-1. NodeJS
+**1. NodeJS**
 
 Download NodeJS for your computer platform at: [https://nodejs.org/en/download/](https://nodejs.org/en/download/)
 
-2. Device Setup
+**2. Device Setup**
 
 Follow this setup instruction: [Getting started with Wio Node ](http://wiki.seeed.cc/Wio_Node/#get-started)
 to use your mobile phone app to perform "read"/"write" with Wio board.
 
-3. IoTCS Setup
+**3. IoTCS Setup**
 
 Refer to Oracle IoTCS official documentation for your general understanding: [Getting started with Oracle IoT Cloud Service](https://docs.oracle.com/en/cloud/paas/iot-cloud/iotgs/getting-started.html)
 
