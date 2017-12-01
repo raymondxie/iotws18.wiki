@@ -2,7 +2,7 @@
 
 After a successful year of running IoT Workshop based on Arduino/NodeMCU devices, communicating sensor data and messages to Oracle IoT Cloud Service, we are back for second version of IoT Workshop.
 
-We will utilize [Wio platform](http://wiki.seeed.cc/Wio/) (either Wio Node, or Wio Link device) which is the popular ESP8266 chip with Grove connector, so it will simplify the wiring for us, and we can really focus on building out the functional use scenarios. Instead of programming Arduino board in the workshops last year, we will be developing Javascript (NodeJS) program on your computer, which can read the sensor data or send actuator signals on Wio-Node through the virtualization of Seeed cloud. 
+We will utilize [Wio platform](http://wiki.seeed.cc/Wio/) (either [Wio Node](http://wiki.seeed.cc/Wio_Node/), or [Wio Link](http://wiki.seeed.cc/Wio_Link/) device) which is the popular ESP8266 chip with Grove connector, so it will simplify the wiring for us, and we can really focus on building out the functional use scenarios. Instead of programming Arduino board in the workshops last year, we will be developing Javascript (NodeJS) program on your computer, which can read the sensor data or send actuator signals on Wio-Node through the virtualization of Seeed cloud. 
 
 ## Diagram
 
