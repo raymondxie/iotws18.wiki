@@ -32,8 +32,21 @@ If you are interested in creating NodeJS client from scratch, you can find instr
 
 During IoT Workshop, we will provide all participants the IoTCS instance and sample client code to jump start the process. We will help you to provision your device, and you will just need to modify a little bit to reflect your project setup.
 
-## Experiments
+## Exercises
 1. IoT Test without a single line of coding
+
+Mobile app setup, IFTTT Do button, IFTTT Seeed channel, Phone event to trigger buzzer/light
+
 2. Collecting sensor data to IoT Cloud Service
+
+Provision your device, link Wio ports (sensors) to device model, Modify and execute your IoT code
+
 3. Controlling *something* through IoT Cloud Service
- 
+
+
+## Just some more ideas you can try...
+
+
+## Reference
+
+[Advanced User Guide](https://github.com/Seeed-Studio/Wio_Link/wiki)
