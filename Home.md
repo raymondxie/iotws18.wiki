@@ -26,6 +26,12 @@ to use your mobile phone app to perform "read"/"write" with Wio board.
 
 3. IoTCS Setup
 
+Refer to Oracle IoTCS official documentation for your general understanding: [Getting started with Oracle IoT Cloud Service](https://docs.oracle.com/en/cloud/paas/iot-cloud/iotgs/getting-started.html)
+
+If you are interested in creating NodeJS client from scratch, you can find instruction here: [Writing NodeJS client for IoT Cloud Service](http://www.oracle.com/webfolder/technetwork/tutorials/obe/cloud/iot/IoT%20Quick%20Start%20JavaScript/IoTQuickStartJavaScript.html#overview)
+
+During IoT Workshop, we will provide all participants the IoTCS instance and sample client code to jump start the process. We will help you to provision your device, and you will just need to modify a little bit to reflect your project setup.
+
 ## Experiments
 1. IoT Test without a single line of coding
 2. Collecting sensor data to IoT Cloud Service
