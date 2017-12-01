@@ -2,13 +2,22 @@
 
 After a successful year of running IoT Workshop based on Arduino/NodeMCU devices, communicating sensor data and messages to Oracle IoT Cloud Service, we are back for second version of IoT Workshop.
 
-We will utilize Wio-Node (or Wio-Link) devices which is the popular ESP8266 chip with Grove connector, so it will simplify the wiring for us, and we can really focus on building out the functional use scenarios.
+We will utilize Wio-Node (or Wio-Link) devices which is the popular ESP8266 chip with Grove connector, so it will simplify the wiring for us, and we can really focus on building out the functional use scenarios. Instead of programming Arduino board in the workshops last year, we will be developing Javascript (NodeJS) program on your computer, which can read the sensor data or send actuator signals on Wio-Node through the virtualization of Seeed cloud. 
 
 ## Diagram
+
+The following overall diagram explains how all the pieces come together for IoT Workshop.
 ![diagram](https://github.com/raymondxie/iotws18/blob/master/images/diagram.png)
+
+1. Grove sensors (input) and actuators (output) are connected to Wio Node;
+2. Seeed cloud (need an account and register the Wio Node) then virtualizes the connected sensors/actuators as REST endpoints; 
+3. On cellphone (Wio App), or computer (NodeJS/Java programs) can access the REST endpoints to read data or control an output;
+4. On computer, NodeJS program (IoTCS client) communicates with Oracle IoTCS, to record sensor data or receive control command.
 
 ## Setup
 1. NodeJS
+Download NodeJS for your computer platform at: [https://nodejs.org/en/download/](https://nodejs.org/en/download/)
+
 2. Device Setup
 3. IoTCS Setup
 
