@@ -6,4 +6,4 @@ Host Instruction page for IoT Workshop 2018
 
 3. Facilitate participants
 
-
+4. Conference WiFi network
