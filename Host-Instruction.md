@@ -1,13 +1,25 @@
-Host Instruction page for IoT Workshop 2018
+## Preparation Before the Event
+1. Understand Oracle IoTCS 
+Understand device model, IoT application, and how device connecting to IoTCS
 
-1. Prepare IoTCS instance
-create a new IoT application for each conference event
+2. Prepare IoTCS instance
+Create a new IoT application for each conference event
 
-2. Provision device
-shall have a naming convention, and a filter field for easily assign devices to each event/application.
-
-3. Facilitate participants
+3. Provision device
+Shall have a naming convention, and a filter field for easily assign devices to each event/application.
 
 
-4. Conference WiFi network
-2.4GHz wifi router, need wired network drop
+
+## During Event Setup
+
+1. Make sure the event venue provide a "wired" network drop at IoT Workshop area
+
+2. Connect a 2.4GHz wifi router to "wired" network, and ensure the WiFi network has "direct" internet connection
+
+3. Do a test run, going through the IoT Workshop session
+
+
+## Lead Workshop Session
+
+1. Facilitate participants
+
