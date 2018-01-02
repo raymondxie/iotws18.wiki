@@ -47,11 +47,15 @@ During IoT Workshop, we will provide all participants the IoTCS instance and sam
 
 Mobile app setup, IFTTT Do button, IFTTT Seeed channel, Phone event to trigger buzzer/light
 
-2. Collecting sensor data to IoT Cloud Service
+2. Develop a feedback loop
+
+Write a NodeJS program to write sensor data (either Light or Temperature), and use the reading to control the LED bar level, or LED light blinking speed, or the sound of buzzer.  The output component should reflect the reading of inputs.
+
+3. Collect sensor data to IoT Cloud Service
 
 Provision your device, link Wio ports (sensors) to device model, Modify and execute your IoT code
 
-3. Controlling *something* through IoT Cloud Service
+4. Control *something* through IoT Cloud Service
 
 
 ## Just some more ideas you can try...
