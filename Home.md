@@ -4,6 +4,16 @@ After a successful year of running IoT Workshop based on Arduino/NodeMCU devices
 
 We will utilize [Wio platform](http://wiki.seeed.cc/Wio/) (either [Wio Node](http://wiki.seeed.cc/Wio_Node/), or [Wio Link](http://wiki.seeed.cc/Wio_Link/) device) which is the popular ESP8266 chip with Grove connector, so it will simplify the wiring for us, and we can really focus on building out the functional use scenarios. Instead of programming Arduino board in the workshops last year, we will be developing Javascript (NodeJS) program on your computer, which can read the sensor data or send actuator signals on Wio-Node through the virtualization of Seeed cloud. 
 
+## Components
+
+Each participant will receive a package consists of a board and some grove parts.
+The board could be either a Wio-Node or Wio-Link:
+![board](https://github.com/raymondxie/iotws18/blob/master/images/wio-board.jpg)
+Wio-Node has two connectors, and Wio-Link has six connectors.
+
+Grove parts include two sensors as input: light sensor, temperature & humidity sensor; and two output components: buzzer, LED light or LED bar.
+![grove components](https://github.com/raymondxie/iotws18/blob/master/images/grove-parts.jpg)
+
 ## Diagram
 
 The following overall diagram explains how all the pieces come together for IoT Workshop.
