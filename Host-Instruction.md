@@ -10,7 +10,9 @@ Understand device model and create a new IoT application for each conference eve
  and  [About IoT Application](https://docs.oracle.com/en/cloud/paas/iot-cloud/iotgs/creating-and-managing-applications.html)
 
 3. Provision device
+
 Shall have a naming convention, and a filter field for easily assign devices to each event/application.
+[Details later]
 
 
 
@@ -18,9 +20,10 @@ Shall have a naming convention, and a filter field for easily assign devices to 
 
 1. Make sure the event venue provide a "wired" network drop at IoT Workshop area
 
-2. Connect a 2.4GHz wifi router to "wired" network, and ensure the WiFi network has "direct" internet connection
+2. Connect a 2.4GHz wifi router to "wired" network, and ensure the WiFi network has "direct" internet connection. We will provide a Netis Router.
 
-3. Do a test run, going through the IoT Workshop session
+3. Do a test run, going through the IoT Workshop: 
+[Session Content](https://github.com/raymondxie/iotws18/wiki)
 
 
 ## Lead Workshop Session
