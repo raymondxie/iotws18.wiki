@@ -14,6 +14,7 @@ Understand device model and create a new IoT application for each conference eve
 Shall have a naming convention, and a filter field for easily assign devices to each event/application.
 [Details later]
 
+4. Be proficient in navigating around IoTCS GUI
 
 
 ## During Event Setup
@@ -28,5 +29,13 @@ Shall have a naming convention, and a filter field for easily assign devices to 
 
 ## Lead Workshop Session
 
-1. Facilitate participants
+1. Explain the purpose and components of Workshop to participants if needed
+
+
+2. Facilitate device registration and provision
+
+
+3. Show the incoming sensor data
+
+
 
