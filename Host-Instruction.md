@@ -5,9 +5,9 @@ Understand device model, IoT application, and how device connecting to IoTCS. Re
 
 2. Prepare IoTCS instance
 
-Understand device model and create a new IoT application for each conference event
+Understand device model and create a new IoT application for each conference event:
 [About Device Model](https://docs.oracle.com/en/cloud/paas/iot-cloud/iotgs/creating-and-managing-device-models.html)
-[About IoT Application](https://docs.oracle.com/en/cloud/paas/iot-cloud/iotgs/creating-and-managing-applications.html)
+ and  [About IoT Application](https://docs.oracle.com/en/cloud/paas/iot-cloud/iotgs/creating-and-managing-applications.html)
 
 3. Provision device
 Shall have a naming convention, and a filter field for easily assign devices to each event/application.
