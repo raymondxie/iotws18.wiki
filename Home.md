@@ -51,9 +51,14 @@ Mobile app setup, IFTTT Do button, IFTTT Seeed channel, Phone event to trigger b
 
 Write a NodeJS program to write sensor data (either Light or Temperature), and use the reading to control the LED bar level, or LED light blinking speed, or the sound of buzzer.  The output component should reflect the reading of inputs.
 
+Hint: Use [testWio.js](https://github.com/raymondxie/iotws18/blob/master/testWio.js) as starting point.
+Add some logic to link the "read/stream" with "write" commands.
+
 3. Collect sensor data to IoT Cloud Service
 
-Provision your device, link Wio ports (sensors) to device model, Modify and execute your IoT code
+Provision your device, link Wio ports (sensors) to device model, Modify and execute your IoT code.
+
+Hint: To facilitate the workshop, a [sensor-config.js](https://github.com/raymondxie/iotws18/blob/master/sensor-config.js) file is provided to establish the link between virtual Wio pin connector and device model attribute in IoTCS.
 
 4. Control *something* through IoT Cloud Service
 
