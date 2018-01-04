@@ -39,3 +39,7 @@ Shall have a naming convention, and a filter field for easily assign devices to 
 
 
 
+**TODO**
+Setup our own device virtualization server 
+Host training (send one participant kit to trainer directly)
+
