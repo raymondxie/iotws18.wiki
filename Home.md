@@ -63,8 +63,6 @@ Hint: To facilitate the workshop, a [sensor-config.js](https://github.com/raymon
 4. Control *something* through IoT Cloud Service
 
 
-## Just some more ideas you can try...
-
 
 ## Reference
 
