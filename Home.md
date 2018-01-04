@@ -43,24 +43,24 @@ If you are interested in creating NodeJS client from scratch, you can find instr
 During IoT Workshop, we will provide all participants the IoTCS instance and sample client code to jump start the process. We will help you to provision your device, and you will just need to modify a little bit to reflect your project setup.
 
 ## Exercises
-1. IoT Test without a single line of coding
+**1. IoT Test without a single line of coding**
 
 Mobile app setup, IFTTT Do button, IFTTT Seeed channel, Phone event to trigger buzzer/light
 
-2. Develop a feedback loop
+**2. Develop a feedback loop**
 
 Write a NodeJS program to write sensor data (either Light or Temperature), and use the reading to control the LED bar level, or LED light blinking speed, or the sound of buzzer.  The output component should reflect the reading of inputs.
 
 Hint: Use [testWio.js](https://github.com/raymondxie/iotws18/blob/master/testWio.js) as starting point.
 Add some logic to link the "read/stream" with "write" commands.
 
-3. Collect sensor data to IoT Cloud Service
+**3. Collect sensor data to IoT Cloud Service**
 
 Provision your device, link Wio ports (sensors) to device model, Modify and execute your IoT code.
 
 Hint: To facilitate the workshop, a [sensor-config.js](https://github.com/raymondxie/iotws18/blob/master/sensor-config.js) file is provided to establish the link between virtual Wio pin connector and device model attribute in IoTCS.
 
-4. Control *something* through IoT Cloud Service
+**4. Control LED light through IoT Cloud Service**
 
 
 
