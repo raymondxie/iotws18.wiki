@@ -62,7 +62,7 @@ Provision your device, link Wio ports (sensors) to device model, Modify and exec
 
 Hint: To facilitate the workshop, a [sensor-config.js](https://github.com/raymondxie/iotws18/blob/master/sensor-config.js) file is provided to establish the link between virtual Wio pin connector and device model attribute in IoTCS.
 
-**4. Control LED light through IoT Cloud Service**
+**4. Control LED bar, or Buzzer through IoT Cloud Service**
 
 
 
