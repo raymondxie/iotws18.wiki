@@ -45,6 +45,13 @@ If you are interested in creating NodeJS client from scratch, you can find instr
 During IoT Workshop, we will provide all participants the IoTCS instance and sample client code to jump start the process. We will help you to provision your device, and you will just need to modify a little bit to reflect your project setup.
 
 ## Exercises
+**0. Example sensor hookup for Wio-link and Wio-node**
+
+[Wio-link with all sensors](https://github.com/raymondxie/iotws18/blob/master/images/wiolink-all.jpg) <br/>
+[Wio-node with light sensor and LED bar](https://github.com/raymondxie/iotws18/blob/master/images/wionode-light-bar.jpg) <br/>
+[Wio-node with temperature sensor and LED bar](https://github.com/raymondxie/iotws18/blob/master/images/wionode-temp-buzzer.jpg) <br/>
+[Wio-node with light sensor and LED light](https://github.com/raymondxie/iotws18/blob/master/images/wionode-light-light.jpg) <br/>
+
 **1. IoT Test without a single line of coding**
 
 Mobile app setup, IFTTT Do button, IFTTT Seeed channel, Phone event to trigger buzzer/light
