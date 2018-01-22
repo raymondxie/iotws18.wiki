@@ -48,6 +48,8 @@ During IoT Workshop, we will provide all participants the IoTCS instance and sam
 **0. Example sensor hookup for Wio-link and Wio-node**
 
 Note: Light sensor - Luminance Sensor
+Buzzer - Speaker
+
 
 
 [Wio-link with all sensors](https://github.com/raymondxie/iotws18/blob/master/images/wiolink-all.jpg) <br/>
@@ -67,7 +69,7 @@ Download source code: git clone https://github.com/raymondxie/iotws18
 
 Need explain how to get access-token for the sensor-config.js
 
-Write a NodeJS program to write sensor data (either Light or Temperature), and use the reading to control the LED bar level, or LED light blinking speed, or the sound of buzzer.  The output component should reflect the reading of inputs.
+Write a NodeJS program to read sensor data (either Light or Temperature), and use the reading to control the LED bar level, or LED light blinking speed, or the sound of buzzer.  The output component should reflect the reading of inputs.
 
 Hint: Use [testWio.js](https://github.com/raymondxie/iotws18/blob/master/testWio.js) as starting point.
 Add some logic to link the "read/stream" with "write" commands.
