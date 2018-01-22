@@ -72,6 +72,8 @@ Mobile app setup, IFTTT Do button, IFTTT Seeed channel, Phone event to trigger b
 
 Download source code: git clone https://github.com/raymondxie/iotws18
 
+npm install 
+
 Need explain how to get access-token for the sensor-config.js
 
 Write a NodeJS program to read sensor data (either Light or Temperature), and use the reading to control the LED bar level, or LED light blinking speed, or the sound of buzzer.  The output component should reflect the reading of inputs.
