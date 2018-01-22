@@ -49,24 +49,35 @@ During IoT Workshop, we will provide all participants the IoTCS instance and sam
 
 Here are some example sensor hookup for your reference
 
-Note: 
-
-Light sensor - Luminance Sensor
-
-Buzzer - Speaker
-
-
-
 [Wio-link with all sensors](https://github.com/raymondxie/iotws18/blob/master/images/wiolink-all.jpg) <br/>
 [Wio-node with light sensor and LED bar](https://github.com/raymondxie/iotws18/blob/master/images/wionode-light-bar.jpg) <br/>
 [Wio-node with temperature sensor and LED bar](https://github.com/raymondxie/iotws18/blob/master/images/wionode-temp-buzzer.jpg) <br/>
 [Wio-node with light sensor and LED light](https://github.com/raymondxie/iotws18/blob/master/images/wionode-light-light.jpg) <br/>
 
-**1. IoT Test without a single line of coding**  
+**1. Connection and Configuration**  
 
-remove step #1
+Note: the following are equivalent<br/>
+Light sensor - Luminance Sensor<br/>
+Buzzer - Speaker<br/>
 
-Mobile app setup, IFTTT Do button, IFTTT Seeed channel, Phone event to trigger buzzer/light
+You will need to configuration sensor-config.js, to reflect your sensor setup on the board, as well as the access-token to Wio virtualization server.
+
+I will put an image to illustrate where to get the "access-server", "pin" and "property" information for the configuration.
+
+
+`  {
+    // Light Sensor
+    "type": "INPUT",
+    "pin": "GroveLuminanceA0",
+    "property": "luminance",
+    "attr": "light",
+    "val": 0
+  },
+`
+
+
+
+
 
 **2. Develop a feedback loop**
 
@@ -74,7 +85,6 @@ Download source code: git clone https://github.com/raymondxie/iotws18
 
 npm install 
 
-Need explain how to get access-token for the sensor-config.js
 
 Write a NodeJS program to read sensor data (either Light or Temperature), and use the reading to control the LED bar level, or LED light blinking speed, or the sound of buzzer.  The output component should reflect the reading of inputs.
 
