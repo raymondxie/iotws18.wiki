@@ -55,7 +55,9 @@ Note: Light sensor - Luminance Sensor
 [Wio-node with temperature sensor and LED bar](https://github.com/raymondxie/iotws18/blob/master/images/wionode-temp-buzzer.jpg) <br/>
 [Wio-node with light sensor and LED light](https://github.com/raymondxie/iotws18/blob/master/images/wionode-light-light.jpg) <br/>
 
-**1. IoT Test without a single line of coding**
+**1. IoT Test without a single line of coding**  
+
+remove step #1
 
 Mobile app setup, IFTTT Do button, IFTTT Seeed channel, Phone event to trigger buzzer/light
 
