@@ -47,6 +47,9 @@ During IoT Workshop, we will provide all participants the IoTCS instance and sam
 ## Exercises
 **0. Example sensor hookup for Wio-link and Wio-node**
 
+Note: Light sensor - Luminance Sensor
+
+
 [Wio-link with all sensors](https://github.com/raymondxie/iotws18/blob/master/images/wiolink-all.jpg) <br/>
 [Wio-node with light sensor and LED bar](https://github.com/raymondxie/iotws18/blob/master/images/wionode-light-bar.jpg) <br/>
 [Wio-node with temperature sensor and LED bar](https://github.com/raymondxie/iotws18/blob/master/images/wionode-temp-buzzer.jpg) <br/>
