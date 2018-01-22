@@ -63,6 +63,10 @@ Mobile app setup, IFTTT Do button, IFTTT Seeed channel, Phone event to trigger b
 
 **2. Develop a feedback loop**
 
+Download source code: git clone https://github.com/raymondxie/iotws18
+
+Need explain how to get access-token for the sensor-config.js
+
 Write a NodeJS program to write sensor data (either Light or Temperature), and use the reading to control the LED bar level, or LED light blinking speed, or the sound of buzzer.  The output component should reflect the reading of inputs.
 
 Hint: Use [testWio.js](https://github.com/raymondxie/iotws18/blob/master/testWio.js) as starting point.
