@@ -31,6 +31,7 @@ Shall have a naming convention, and a filter field for easily assign devices to 
 
 1. Explain the purpose and components of Workshop to participants if needed
 
+2.0 Wio device WiFi connection, one by one.
 
 2. Facilitate device registration and provision
 
