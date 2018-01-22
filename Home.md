@@ -47,7 +47,12 @@ During IoT Workshop, we will provide all participants the IoTCS instance and sam
 ## Exercises
 **0. Example sensor hookup for Wio-link and Wio-node**
 
-Note: Light sensor - Luminance Sensor
+Here are some example sensor hookup for your reference
+
+Note: 
+
+Light sensor - Luminance Sensor
+
 Buzzer - Speaker
 
 
