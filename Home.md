@@ -34,7 +34,7 @@ Download NodeJS for your computer platform at: [https://nodejs.org/en/download/]
 **2. Device Setup**
 
 Follow this setup instruction: [Getting started with Wio Node ](http://wiki.seeed.cc/Wio_Node/#get-started)
-to use your mobile phone app to perform "read"/"write" with Wio board.
+to use your mobile phone app to perform "read"/"write" with Wio board. Please follow step 1 to step 5, and you can replace the Grove LED used in the example, with LED Bar we supplied.
 
 **3. IoTCS Setup**
 
@@ -42,25 +42,30 @@ Refer to Oracle IoTCS official documentation for your general understanding: [Ge
 
 If you are interested in creating NodeJS client from scratch, you can find instruction here: [Writing NodeJS client for IoT Cloud Service](http://www.oracle.com/webfolder/technetwork/tutorials/obe/cloud/iot/IoT%20Quick%20Start%20JavaScript/IoTQuickStartJavaScript.html#overview)
 
-During IoT Workshop, we will provide all participants the IoTCS instance and sample client code to jump start the process. We will help you to provision your device, and you will just need to modify a little bit to reflect your project setup.
+During IoT Workshop, we will provide all participants the IoTCS instance and sample client code to jump start the process. We will help you to provision your device, and you will just need to modify a little bit to reflect your project setup. Please ask us when you get to this step.
 
 ## Exercises
+
 **0. Example sensor hookup for Wio-link and Wio-node**
 
-Here are some example sensor hookup for your reference
+During "step 2 Device Setup" above, you have connected a LED Bar to Wio Node or Wio Link board. 
+
+The grove connectors on the Wio Link or Wio Node board could be digital, analog, I2C and UART etc. So they are not exactly the same, and different sensors may only connect to certain connectors.
+
+Here are some example sensor hookup for your reference:
 
 [Wio-link with all sensors](https://github.com/raymondxie/iotws18/blob/master/images/wiolink-all.jpg) <br/>
 [Wio-node with light sensor and LED bar](https://github.com/raymondxie/iotws18/blob/master/images/wionode-light-bar.jpg) <br/>
-[Wio-node with temperature sensor and LED bar](https://github.com/raymondxie/iotws18/blob/master/images/wionode-temp-buzzer.jpg) <br/>
+[Wio-node with temperature sensor and a buzzer](https://github.com/raymondxie/iotws18/blob/master/images/wionode-temp-buzzer.jpg) <br/>
 [Wio-node with light sensor and LED light](https://github.com/raymondxie/iotws18/blob/master/images/wionode-light-light.jpg) <br/>
 
 **1. Connection and Configuration**  
 
 Note: the following are equivalent<br/>
-Light sensor - Luminance Sensor<br/>
-Buzzer - Speaker<br/>
+Light sensor is the same as Luminance Sensor, which detect light level.<br/>
+Buzzer and Speaker is equivalent,  and you may choose a frequency between 200 - 800, for pleasant sound range<br/>
 
-You will need to configuration sensor-config.js, to reflect your sensor setup on the board, as well as the access-token to Wio virtualization server.
+You will need to configuration sensor-config.js, to reflect what sensor is connected on which connector of the board, as well as need configure the access-token to Wio virtualization server.
 
 I will put an image to illustrate where to get the "access-server", "pin" and "property" information for the configuration.
 
