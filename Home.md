@@ -62,6 +62,10 @@ Here are some example sensor hookup for your reference:
 [Wio-node with temperature sensor and a buzzer](https://github.com/raymondxie/iotws18/blob/master/images/wionode-temp-buzzer.jpg) <br/>
 [Wio-node with light sensor and LED light](https://github.com/raymondxie/iotws18/blob/master/images/wionode-light-light.jpg) <br/>
 
+Some sensors may have equivalent names, for example: <br/>
+**Light sensor** is the same as **Luminance Sensor**, which detects light level.<br/>
+**Buzzer** and **Speaker** is equivalent,  and you may choose a frequency between 300 - 700, for pleasant sound range<br/>
+
 
 **2. Develop a feedback loop**
 
@@ -77,11 +81,7 @@ Add some logic to link the "read/stream" with "write" commands.
 
 **3. Connection and Configuration**  
 
-Some sensors may have equivalent names, for example: <br/>
-Light sensor is the same as Luminance Sensor, which detect light level.<br/>
-Buzzer and Speaker is equivalent,  and you may choose a frequency between 200 - 800, for pleasant sound range<br/>
-
-You will need to configuration **sensor-config.js**, to reflect what sensor is connected on which pin or connector of the board, as well as need configure the access-token to Wio virtualization server.
+You will need to configuration **sensor-config.js**, to reflect what sensor is connected on which pin or connector of the board, and that sensor reading is mapped to what data attribute defined in device model in IoTCS. Also you need configure the access-token to Wio virtualization server.
 
 Here is an image to illustrate where to get the "access-server", "pin" and "property" information for the configuration: <br/>
 
