@@ -76,8 +76,8 @@ Please read the "README.md" page to understand the roles of each project file.
 
 Change directory to where you just cloned the source code, and run this to install some libraries: _npm install_ 
 
-Hint: Use [testWio.js](https://github.com/raymondxie/iotws18/blob/master/testWio.js) as starting point.
-Add some logic to link the "read/stream" with "write" commands.
+Use [testWio.js](https://github.com/raymondxie/iotws18/blob/master/testWio.js) as starting point.
+Add some logic to link the "read/stream" with "write" commands. Note that the javascript code needs to have an access_token to indicate which device you are using, you can find your device's access_token in the "View API" tab of Wio App, take that access_token, and update it in "sensor-config.js" file. You can refer next step to find out how to get your access_token.
 
 **3. Connection and Configuration**  
 
