@@ -40,15 +40,16 @@ If you have a Wio Link board, please connect LED Bar to UART pin (or connector),
 
 **3. IoTCS Setup**
 
-Refer to Oracle IoTCS official documentation for your general understanding: [Getting started with Oracle IoT Cloud Service](https://docs.oracle.com/en/cloud/paas/iot-cloud/iotgs/getting-started.html)
+During this IoT Workshop, we will provide all participants the IoTCS instance and sample client code to jump start the process. We will help you to provision your device, and you will just need to modify a little bit to reflect your project setup. Please ask us when you get to this step.
+
+If you are interested in knowing Oracle IoT Cloud Service, please refer to Oracle IoTCS official documentation for your general understanding: [Getting started with Oracle IoT Cloud Service](https://docs.oracle.com/en/cloud/paas/iot-cloud/iotgs/getting-started.html)
 
 If you are interested in creating NodeJS client from scratch, you can find instruction here: [Writing NodeJS client for IoT Cloud Service](http://www.oracle.com/webfolder/technetwork/tutorials/obe/cloud/iot/IoT%20Quick%20Start%20JavaScript/IoTQuickStartJavaScript.html#overview)
 
-During IoT Workshop, we will provide all participants the IoTCS instance and sample client code to jump start the process. We will help you to provision your device, and you will just need to modify a little bit to reflect your project setup. Please ask us when you get to this step.
 
 ## Exercises
 
-**0. Example sensor hookup for Wio-link and Wio-node**
+**1. Example sensor hookup for Wio-link and Wio-node**
 
 During "step 2 Device Setup" above, you have connected a LED Bar to Wio Node or Wio Link board. 
 
@@ -61,7 +62,20 @@ Here are some example sensor hookup for your reference:
 [Wio-node with temperature sensor and a buzzer](https://github.com/raymondxie/iotws18/blob/master/images/wionode-temp-buzzer.jpg) <br/>
 [Wio-node with light sensor and LED light](https://github.com/raymondxie/iotws18/blob/master/images/wionode-light-light.jpg) <br/>
 
-**1. Connection and Configuration**  
+
+**2. Develop a feedback loop**
+
+By now, you have practiced with Wio App built-in "View API" page, to make some readings and actions. In this exercise, you can write a NodeJS program to read sensor data (either Light or Temperature), and use the reading to control the LED bar level, or LED light blinking speed, or the sound of buzzer.  The output component should reflect the reading of inputs.
+
+We have prepared sample source code, you can download, or git clone it: _git clone https://github.com/raymondxie/iotws18_ .
+Please read the "README.md" page to understand the roles of each project file.
+
+Change directory to where you just cloned the source code, and run this to install some libraries: _npm install_ 
+
+Hint: Use [testWio.js](https://github.com/raymondxie/iotws18/blob/master/testWio.js) as starting point.
+Add some logic to link the "read/stream" with "write" commands.
+
+**3. Connection and Configuration**  
 
 Some sensors may have equivalent names, for example: <br/>
 Light sensor is the same as Luminance Sensor, which detect light level.<br/>
@@ -83,25 +97,16 @@ Here is an image to illustrate where to get the "access-server", "pin" and "prop
 
 
 
+**4. Collect sensor data to IoT Cloud Service**
 
-**2. Develop a feedback loop**
+Great! You have connected sensors, and configured the board and sensors properly. Before you can stream sensor reading into Oracle IoT Cloud Service, we need help you to provision your device, so your device can talk to Oracle IoTCS in a secure fashion.
 
-Your task: write a NodeJS program to read sensor data (either Light or Temperature), and use the reading to control the LED bar level, or LED light blinking speed, or the sound of buzzer.  The output component should reflect the reading of inputs.
+To facilitate the workshop, a [sensor-config.js](https://github.com/raymondxie/iotws18/blob/master/sensor-config.js) file is provided to establish the link between virtual Wio pin connector and device model attribute in IoTCS.
 
-Download source code, or git clone it: _git clone https://github.com/raymondxie/iotws18_ .
-Please read the "README.md" page to understand the roles of each project file.
-
-Change directory to where you just cloned the source code, and run this to install some libraries: _npm install_ 
-
-
-Hint: Use [testWio.js](https://github.com/raymondxie/iotws18/blob/master/testWio.js) as starting point.
-Add some logic to link the "read/stream" with "write" commands.
-
-**3. Collect sensor data to IoT Cloud Service**
-
-Provision your device, link Wio ports (sensors) to device model, Modify and execute your IoT code.
-
-Hint: To facilitate the workshop, a [sensor-config.js](https://github.com/raymondxie/iotws18/blob/master/sensor-config.js) file is provided to establish the link between virtual Wio pin connector and device model attribute in IoTCS.
+In most cases, you can just run: <br/>
+`node wio-iotcs-client.js <provision_file> <provision_file_secret>`
+and the sensor reading on your board is pushed into IoTCS. <br/>
+Please ask us to show your data input in IoT Cloud Service.
 
 **4. Control LED bar, or Buzzer through IoT Cloud Service**
 
