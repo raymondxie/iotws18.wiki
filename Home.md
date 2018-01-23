@@ -36,6 +36,8 @@ Download NodeJS for your computer platform at: [https://nodejs.org/en/download/]
 Follow this setup instruction: [Getting started with Wio Node ](http://wiki.seeed.cc/Wio_Node/#get-started)
 to use your mobile phone app to perform "read"/"write" with Wio board. Please follow step 1 to step 5, and you can replace the Grove LED used in the example, with LED Bar we supplied.
 
+If you have a Wio Link board, please connect LED Bar to UART pin (or connector). If you have a Wio Node board, please check this image: [Wio-node with light sensor and LED bar](https://github.com/raymondxie/iotws18/blob/master/images/wionode-light-bar.jpg) <br/>
+
 **3. IoTCS Setup**
 
 Refer to Oracle IoTCS official documentation for your general understanding: [Getting started with Oracle IoT Cloud Service](https://docs.oracle.com/en/cloud/paas/iot-cloud/iotgs/getting-started.html)
@@ -61,17 +63,15 @@ Here are some example sensor hookup for your reference:
 
 **1. Connection and Configuration**  
 
-Note: the following are equivalent<br/>
+Some sensors may have equivalent names, for example: <br/>
 Light sensor is the same as Luminance Sensor, which detect light level.<br/>
 Buzzer and Speaker is equivalent,  and you may choose a frequency between 200 - 800, for pleasant sound range<br/>
 
-You will need to configuration sensor-config.js, to reflect what sensor is connected on which connector of the board, as well as need configure the access-token to Wio virtualization server.
+You will need to configuration **sensor-config.js**, to reflect what sensor is connected on which pin or connector of the board, as well as need configure the access-token to Wio virtualization server.
 
-I will put an image to illustrate where to get the "access-server", "pin" and "property" information for the configuration.
-
+Here is an image to illustrate where to get the "access-server", "pin" and "property" information for the configuration: <br/>
 
 `  {
-    // Light Sensor
     "type": "INPUT",
     "pin": "GroveLuminanceA0",
     "property": "luminance",
