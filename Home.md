@@ -87,12 +87,13 @@ Here is an image to illustrate where to get the "access-server", "pin" and "prop
 
 `  {
     "type": "INPUT",
-    "pin": "GroveLuminanceA0",
-    "property": "luminance",
+    "pin": "_GroveLuminanceA0_",
+    "property": "_luminance_",
     "attr": "light",
     "val": 0
   },
 `
+![Information for sensor-config](https://github.com/raymondxie/iotws18/blob/master/images/api-page.jpg) <br/>
 
 
 
