@@ -87,15 +87,13 @@ Here is an image to illustrate where to get the "access-server", "pin" and "prop
 
 `  {
     "type": "INPUT",
-    "pin": "_GroveLuminanceA0_",
-    "property": "_luminance_",
+    "pin": "GroveLuminanceA0",
+    "property": "luminance",
     "attr": "light",
     "val": 0
   },
 `
 ![Information for sensor-config](https://github.com/raymondxie/iotws18/blob/master/images/api-page.jpg) <br/>
-
-
 
 
 **4. Collect sensor data to IoT Cloud Service**
@@ -105,12 +103,13 @@ Great! You have connected sensors, and configured the board and sensors properly
 To facilitate the workshop, a [sensor-config.js](https://github.com/raymondxie/iotws18/blob/master/sensor-config.js) file is provided to establish the link between virtual Wio pin connector and device model attribute in IoTCS.
 
 In most cases, you can just run: <br/>
-`node wio-iotcs-client.js <provision_file> <provision_file_secret>`
+`node wio-iotcs-client.js <provision_file> <provision_file_secret>` <br/>
 and the sensor reading on your board is pushed into IoTCS. <br/>
 Please ask us to show your data input in IoT Cloud Service.
 
-**4. Control LED bar, or Buzzer through IoT Cloud Service**
+**5. Control LED bar, or Buzzer through IoT Cloud Service**
 
+We have set up IoT Cloud Service / Asset Monitoring, so that it would trigger LED Bar light, or Buzzer based on your sensor data feed into IoTCS; or we can trigger the action by manual action within IoTCS. Please ask us to show a demo.
 
 
 ## Reference
