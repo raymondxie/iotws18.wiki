@@ -36,7 +36,7 @@ Download NodeJS for your computer platform at: [https://nodejs.org/en/download/]
 Follow this setup instruction: [Getting started with Wio Node ](http://wiki.seeed.cc/Wio_Node/#get-started)
 to use your mobile phone app to perform "read"/"write" with Wio board. Please follow step 1 to step 5, and you can replace the Grove LED used in the example, with LED Bar we supplied.
 
-If you have a Wio Link board, please connect LED Bar to UART pin (or connector). If you have a Wio Node board, please check this image: [Wio-node with light sensor and LED bar](https://github.com/raymondxie/iotws18/blob/master/images/wionode-light-bar.jpg) <br/>
+If you have a Wio Link board, please connect LED Bar to UART pin (or connector), please check this image: [Wio-link with sensors](https://github.com/raymondxie/iotws18/blob/master/images/wiolink-all.jpg). <br/> If you have a Wio Node board, please check this image: [Wio-node with light sensor and LED bar](https://github.com/raymondxie/iotws18/blob/master/images/wionode-light-bar.jpg) <br/>
 
 **3. IoTCS Setup**
 
@@ -86,12 +86,13 @@ Here is an image to illustrate where to get the "access-server", "pin" and "prop
 
 **2. Develop a feedback loop**
 
-Download source code: git clone https://github.com/raymondxie/iotws18
+Your task: write a NodeJS program to read sensor data (either Light or Temperature), and use the reading to control the LED bar level, or LED light blinking speed, or the sound of buzzer.  The output component should reflect the reading of inputs.
 
-npm install 
+Download source code, or git clone it: _git clone https://github.com/raymondxie/iotws18_ .
+Please read the "README.md" page to understand the roles of each project file.
 
+Change directory to where you just cloned the source code, and run this to install some libraries: _npm install_ 
 
-Write a NodeJS program to read sensor data (either Light or Temperature), and use the reading to control the LED bar level, or LED light blinking speed, or the sound of buzzer.  The output component should reflect the reading of inputs.
 
 Hint: Use [testWio.js](https://github.com/raymondxie/iotws18/blob/master/testWio.js) as starting point.
 Add some logic to link the "read/stream" with "write" commands.
