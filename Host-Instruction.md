@@ -7,7 +7,7 @@ Understand [device model](https://docs.oracle.com/en/cloud/paas/iot-cloud/iotgs/
 For Oracle Code events, here is [IoTCS Console](https://oc-129-144-185-165.compute.oraclecloud.com/ui/)
 Ask Raymond for login credentials.
 
-- video to show login, device model, message page
+**TODO** video to show login, device model, message page
 
 2. Get to know IoT Asset Monitor
 
@@ -18,7 +18,7 @@ We will use IoT Asset Monitor to show charts of incoming sensor data, as well as
 For Oracle Code events, here is [IoT Asset Monitor](https://oc-129-144-185-165.compute.oraclecloud.com/am/)
 Ask Raymond for login credentials.
 
-- video to show login, navigation, create asset / pick asset device, sensor tab, general tab.
+**TODO** video to show login, navigation, create asset / pick asset device, sensor tab, general tab.
 
 
 3. Provision devices
@@ -31,7 +31,7 @@ Activation Code:
 Device Name:
 Location: Lattitude / Longitude (get it on google map)
 
-- video to show how to register a device, and show status (registered, activated) on the device list
+**TODO** video to show how to register a device, and show status (registered, activated) on the device list
 
 
 ## During Event Setup
@@ -52,20 +52,22 @@ Location: Lattitude / Longitude (get it on google map)
 
 2. Wio device WiFi connection setup one by one, in an common event account.
 
-- video: create event account, add device to the account and write down the device ID
+**TODO** video: create event account, add device to the account and write down the device ID
 
 3. Use iOS or Android App to use his/her own assigned device in the event account.
 
 4. Facilitate device registration and provision
 
-- video:
+**TODO** video:
 
 5. Show the incoming sensor data, and trigger an event
 
-- video:
+**TODO** video:
 
 
 **TODO**
+
 Setup our own device virtualization server 
+
 Host training (send one participant kit to trainer directly)
 
