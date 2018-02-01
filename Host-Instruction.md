@@ -1,27 +1,46 @@
 ## Preparation Before the Event
+
 1. Understand Oracle IoTCS 
 
-Understand device model, IoT application, and how device connecting to IoTCS. Reference documentation: [Understanding Oracle IoTCS ](https://docs.oracle.com/en/cloud/paas/iot-cloud/iotgs/understanding-oracle-iot-cloud-service1.html)
+Understand [device model](https://docs.oracle.com/en/cloud/paas/iot-cloud/iotgs/creating-and-managing-device-models.html), [IoT application](https://docs.oracle.com/en/cloud/paas/iot-cloud/iotgs/creating-and-managing-applications.html), and how device connecting to IoTCS. Reference documentation: [Understanding Oracle IoTCS ](https://docs.oracle.com/en/cloud/paas/iot-cloud/iotgs/understanding-oracle-iot-cloud-service1.html)
 
-2. Prepare IoTCS instance
+For Oracle Code events, here is [IoTCS Console](https://oc-129-144-185-165.compute.oraclecloud.com/ui/)
+Ask Raymond for login credentials.
 
-Understand device model and create a new IoT application for each conference event:
-[About Device Model](https://docs.oracle.com/en/cloud/paas/iot-cloud/iotgs/creating-and-managing-device-models.html)
- and  [About IoT Application](https://docs.oracle.com/en/cloud/paas/iot-cloud/iotgs/creating-and-managing-applications.html)
+- video to show login, device model, message page
 
-3. Provision device
+2. Get to know IoT Asset Monitor
 
-Shall have a naming convention, and a filter field for easily assign devices to each event/application.
-[Details later]
+For general information, please refer to official documentation [IoT Asset Monitor](https://cloud.oracle.com/en_US/iot-asset-monitoring-cloud)
 
-4. Be proficient in navigating around IoTCS GUI
+We will use IoT Asset Monitor to show charts of incoming sensor data, as well as trigger an event to remote device to perform an action. You need to choose a device to show as an asset, to display that particular device data.
+
+For Oracle Code events, here is [IoT Asset Monitor](https://oc-129-144-185-165.compute.oraclecloud.com/am/)
+Ask Raymond for login credentials.
+
+- video to show login, navigation, create asset / pick asset device, sensor tab, general tab.
+
+
+3. Provision devices
+
+Understand how to [register a device](https://docs.oracle.com/en/cloud/paas/iot-cloud/iotgs/registering-your-devices.html), and activate device (by running client code the first time with provision secret). Also need to know where to check device activity at [monitor device message](https://docs.oracle.com/en/cloud/paas/iot-cloud/iotgs/managing-device-data-messages.html)
+
+We shall use a naming convention to register devices for each Oracle Code event, so they can be easily recognized and filtered. 
+
+Activation Code:
+Device Name:
+Location: Lattitude / Longitude (get it on google map)
+
+- video to show how to register a device, and show status (registered, activated) on the device list
 
 
 ## During Event Setup
 
 1. Make sure the event venue provide a "wired" network drop at IoT Workshop area
 
+
 2. Connect a 2.4GHz wifi router to "wired" network, and ensure the WiFi network has "direct" internet connection. We will provide a Netis Router.
+
 
 3. Do a test run, going through the IoT Workshop: 
 [Session Content](https://github.com/raymondxie/iotws18/wiki)
@@ -29,15 +48,21 @@ Shall have a naming convention, and a filter field for easily assign devices to 
 
 ## Lead Workshop Session
 
-1. Explain the purpose and components of Workshop to participants if needed
+1. Explain the purpose and components of Workshop to participants if needed.
 
-2.0 Wio device WiFi connection, one by one.
+2. Wio device WiFi connection setup one by one, in an common event account.
 
-2. Facilitate device registration and provision
+- video: create event account, add device to the account and write down the device ID
 
+3. Use iOS or Android App to use his/her own assigned device in the event account.
 
-3. Show the incoming sensor data
+4. Facilitate device registration and provision
 
+- video:
+
+5. Show the incoming sensor data, and trigger an event
+
+- video:
 
 
 **TODO**
