@@ -34,7 +34,7 @@ Download NodeJS for your computer platform at: [https://nodejs.org/en/download/]
 **2. Device Setup**
 
 Follow this setup instruction: [Getting started with Wio Node ](http://wiki.seeed.cc/Wio_Node/#get-started)
-to use your mobile phone app to perform "read"/"write" with Wio board. Please follow step 1 to step 5, and you can replace the Grove LED used in the example, with LED Bar we supplied.
+to use your mobile phone app to perform "read"/"write" with Wio board. Please follow step 1 to step 5, and you can replace the Grove LED used in the example, with LED Bar we supplied. **NOTE: during Workshop session, host instructor will create one account and register devices in that account, you can just login to that account, and choose the device based on the serial number without the need of adding a device.**
 
 If you have a Wio Link board, please connect LED Bar to UART pin (or connector), please check this image: [Wio-link with sensors](https://github.com/raymondxie/iotws18/blob/master/images/wiolink-all.jpg). <br/> If you have a Wio Node board, please check this image: [Wio-node with light sensor and LED bar](https://github.com/raymondxie/iotws18/blob/master/images/wionode-light-bar.jpg) <br/>
 
