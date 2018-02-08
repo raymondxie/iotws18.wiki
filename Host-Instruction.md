@@ -25,11 +25,22 @@ Ask Raymond for login credentials.
 
 Understand how to [register a device](https://docs.oracle.com/en/cloud/paas/iot-cloud/iotgs/registering-your-devices.html), and activate device (by running client code the first time with provision secret). Also need to know where to check device activity at [monitor device message](https://docs.oracle.com/en/cloud/paas/iot-cloud/iotgs/managing-device-data-messages.html)
 
-We shall use a naming convention to register devices for each Oracle Code event, so they can be easily recognized and filtered. 
+We will adopt a naming convention to register device for each participant at each Oracle Code event, so we can easily recognize and filter device easily. 
 
-Activation Code:
-Device Name:
-Location: Lattitude / Longitude (get it on google map)
+To register a device, please prepare the following fields:
+
+Activation Code:  dev-[Seq#]
+
+Device Name:   Code-[CityName]-dev-[Seq#]
+ 
+Location: Latitude, Longitude 
+
+For example, if we are having an Oracle Code event in San Francisco, you can replace [CityName] with SanFrancisco, and pick a sequence number for each participant in that city, starting from 101.
+
+`Activation Code: dev-101`
+`Device Name:   Code-SanFrancisco-dev-101`
+
+
 
 **TODO** video to show how to register a device, and show status (registered, activated) on the device list
 
