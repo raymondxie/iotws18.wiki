@@ -1,6 +1,6 @@
 ## Preparation Before the Event
 
-1. Understand Oracle IoTCS 
+**1. Understand Oracle IoTCS **
 
 Understand [device model](https://docs.oracle.com/en/cloud/paas/iot-cloud/iotgs/creating-and-managing-device-models.html), [IoT application](https://docs.oracle.com/en/cloud/paas/iot-cloud/iotgs/creating-and-managing-applications.html), and how device connecting to IoTCS. Reference documentation: [Understanding Oracle IoTCS ](https://docs.oracle.com/en/cloud/paas/iot-cloud/iotgs/understanding-oracle-iot-cloud-service1.html)
 
@@ -9,7 +9,7 @@ Ask Raymond for login credentials.
 
 This video will show you IoTCS login, Oracle Code IoT App, associated device model, and its message page.
 
-2. Get to know IoT Asset Monitor
+**2. Get to know IoT Asset Monitor**
 
 For general information, please refer to official documentation [IoT Asset Monitor](https://cloud.oracle.com/en_US/iot-asset-monitoring-cloud)
 
@@ -21,7 +21,7 @@ Ask Raymond for login credentials.
 This video will show you IoTAM login, navigation, create asset and pick asset device, sensor tab, and general tab.
 
 
-3. Provision devices
+**3. Provision devices**
 
 Understand how to [register a device](https://docs.oracle.com/en/cloud/paas/iot-cloud/iotgs/registering-your-devices.html), and activate device (by running client code the first time with provision secret). Also need to know where to check device activity at [monitor device message](https://docs.oracle.com/en/cloud/paas/iot-cloud/iotgs/managing-device-data-messages.html)
 
