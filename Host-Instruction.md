@@ -7,7 +7,7 @@ Understand [device model](https://docs.oracle.com/en/cloud/paas/iot-cloud/iotgs/
 For Oracle Code events, here is [IoTCS Console](https://oc-129-144-185-165.compute.oraclecloud.com/ui/)
 Ask Raymond for login credentials.
 
-**TODO** video to show login, device model, message page
+This video will show you IoTCS login, Oracle Code IoT App, associated device model, and its message page.
 
 2. Get to know IoT Asset Monitor
 
@@ -18,7 +18,7 @@ We will use IoT Asset Monitor to show charts of incoming sensor data, as well as
 For Oracle Code events, here is [IoT Asset Monitor](https://oc-129-144-185-165.compute.oraclecloud.com/am/)
 Ask Raymond for login credentials.
 
-**TODO** video to show login, navigation, create asset / pick asset device, sensor tab, general tab.
+This video will show you IoTAM login, navigation, create asset and pick asset device, sensor tab, and general tab.
 
 
 3. Provision devices
