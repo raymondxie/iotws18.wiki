@@ -29,17 +29,14 @@ We will adopt a naming convention to register device for each participant at eac
 
 To register a device, please prepare the following fields:
 
-Activation Code:  **dev-[Seq#]**
-
-Device Name:   **Code-[CityName]-dev-[Seq#]**
- 
-Location: **Latitude, Longitude** 
+    Activation Code:  **dev-[Seq#]**
+    Device Name:   **Code-[CityName]-dev-[Seq#]**
+    Location: **Latitude, Longitude** 
 
 For example, if we are having an Oracle Code event in San Francisco, you can replace [CityName] with SanFrancisco, and pick a sequence number for each participant in that city, starting from 101.
 
-Activation Code: **dev-101**
-
-Device Name: **Code-SanFrancisco-dev-101**
+    Activation Code: **dev-101**
+    Device Name: **Code-SanFrancisco-dev-101**
 
 For the location, you can use Google map to find out the latitude and longitude of the conference venue, by right-click on the map, and choose "What's here" on the popup menu, then it will should you the latitude and longitude data.
 
