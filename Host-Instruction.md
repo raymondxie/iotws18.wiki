@@ -29,18 +29,20 @@ We will adopt a naming convention to register device for each participant at eac
 
 To register a device, please prepare the following fields:
 
-    Activation Code:  **dev-[Seq#]**
-    Device Name:   **Code-[CityName]-dev-[Seq#]**
-    Location: **Latitude, Longitude** 
+    Activation Code:  dev-[Seq#]
+    Device Name:      Code-[CityName]-dev-[Seq#]
+    Location:         Latitude, Longitude
 
-For example, if we are having an Oracle Code event in San Francisco, you can replace [CityName] with SanFrancisco, and pick a sequence number for each participant in that city, starting from 101.
+For example, if we are having an Oracle Code event in San Francisco, you can replace _[CityName]_ with _SanFrancisco_, and pick a sequence number _[Seq#]_ for each participant in that city, starting from 101.
 
-    Activation Code: **dev-101**
-    Device Name: **Code-SanFrancisco-dev-101**
+    Activation Code:  dev-101
+    Device Name:      Code-SanFrancisco-dev-101
 
 For the location, you can use Google map to find out the latitude and longitude of the conference venue, by right-click on the map, and choose "What's here" on the popup menu, then it will should you the latitude and longitude data.
 
-**TODO** video to show how to register a device, and show status (registered, activated) on the device list
+After inputting above fields, you can save it to register that device, and it will ask you for a password for encrypting the device provision file to be downloaded. To be consistent, you can just use _[CityName1]_ as the password for all participants, which would be _SanFrancisco1_ if the event is in San Francisco. The password is required later on to run device client code.
+
+This video will show how to register a device, and check device status (registered, activated) on the device list.
 
 
 ## During Event Setup
