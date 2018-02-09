@@ -5,9 +5,9 @@
 Understand [device model](https://docs.oracle.com/en/cloud/paas/iot-cloud/iotgs/creating-and-managing-device-models.html), [IoT application](https://docs.oracle.com/en/cloud/paas/iot-cloud/iotgs/creating-and-managing-applications.html), and how device connecting to IoTCS. Reference documentation: [Understanding Oracle IoTCS ](https://docs.oracle.com/en/cloud/paas/iot-cloud/iotgs/understanding-oracle-iot-cloud-service1.html)
 
 For Oracle Code events, here is [IoTCS Console](https://oc-129-144-185-165.compute.oraclecloud.com/ui/)
-Ask Raymond for login credentials.
+Ask Raymond (yuhua.xie@oracle.com) for login credentials.
 
-This video will show you IoTCS login, Oracle Code IoT App, associated device model, and its message page.
+This video, [IoTCS console UI](https://youtu.be/FxWI8M4Yr5Q), will show you IoTCS login, Oracle Code IoT App, associated device model, and its message page.
 
 **2. Get to know IoT Asset Monitor**
 
