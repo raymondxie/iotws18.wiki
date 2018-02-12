@@ -33,8 +33,7 @@ Download NodeJS for your computer platform at: [https://nodejs.org/en/download/]
 
 **2. Device Setup**
 
-Follow this setup instruction: [Getting started with Wio Node ](http://wiki.seeed.cc/Wio_Node/#get-started)
-to use your mobile phone app to perform "read"/"write" with Wio board. Please follow step 1 to step 5, and you can replace the Grove LED used in the example, with LED Bar we supplied. **NOTE: during Workshop session, host instructor will create one account and register devices in that account, you can just login to that account, and choose the device based on the serial number without the need of adding a device.**
+**NOTE: during Workshop session, host instructor will create one account and register devices in that account, you can just install Wio App on iPhone or Android phone, login to that account, and choose the device based on the serial number without the need of adding a device.**  When you get home, please follow this setup instruction: [Getting started with Wio Node ](http://wiki.seeed.cc/Wio_Node/#get-started) to use the Wio App to perform "read"/"write" with Wio board. Please follow step 1 to step 5, and you can replace the Grove LED used in the example, with LED Bar we supplied. 
 
 If you have a Wio Link board, please connect LED Bar to UART pin (or connector), please check this image: [Wio-link with sensors](https://github.com/raymondxie/iotws18/blob/master/images/wiolink-all.jpg). <br/> If you have a Wio Node board, please check this image: [Wio-node with light sensor and LED bar](https://github.com/raymondxie/iotws18/blob/master/images/wionode-light-bar.jpg) <br/>
 
@@ -51,11 +50,11 @@ If you are interested in creating NodeJS client from scratch, you can find instr
 
 **1. Example sensor hookup for Wio-link and Wio-node**
 
-During "step 2 Device Setup" above, you have connected a LED Bar to Wio Node or Wio Link board. 
+In the Wio App, there is a list of Wio device in the event account. Choose yours based on the serial number, and then you can start hookup grove sensors.
 
 The grove connectors on the Wio Link or Wio Node board could be digital, analog, I2C and UART etc. So they are not exactly the same, and different sensors may only connect to certain connectors.
 
-Here are some example sensor hookup for your reference:
+Here are some examples of connecting various sensors to the Wio Board, for your reference:
 
 [Wio-link with all sensors](https://github.com/raymondxie/iotws18/blob/master/images/wiolink-all.jpg) <br/>
 [Wio-node with light sensor and LED bar](https://github.com/raymondxie/iotws18/blob/master/images/wionode-light-bar.jpg) <br/>
@@ -64,12 +63,15 @@ Here are some example sensor hookup for your reference:
 
 Some sensors may have equivalent names, for example: <br/>
 **Light sensor** is the same as **Luminance Sensor**, which detects light level.<br/>
-**Buzzer** and **Speaker** is equivalent,  and you may choose a frequency between 300 - 700, for pleasant sound range<br/>
+**Buzzer** and **Speaker** is equivalent,  and you may choose a frequency between 300 - 1000, for pleasant sound range<br/>
 
+For the first practice, I would recommend that you connect light sensor and buzzer, because you can change light sensor data reading easily, and can also hear a sound on the buzzer to confirm everything works.
+
+After you set up in the Wio App to reflect what you have actually connected, please do a firmware update. After that you can get the "View API" screen, and start to read sensor data, control buzzer and/or LED bar.
 
 **2. Develop a feedback loop**
 
-By now, you have practiced with Wio App built-in "View API" page, to make some readings and actions. In this exercise, you can write a NodeJS program to read sensor data (either Light or Temperature), and use the reading to control the LED bar level, or LED light blinking speed, or the sound of buzzer.  The output component should reflect the reading of inputs.
+By now, you have practiced with Wio App built-in "View API" page, to make some readings and actions. In this exercise, you can write a NodeJS program to read sensor data (either Light or Temperature), and use the reading to control the LED bar level, or LED light blinking speed, or the sound of buzzer.  The output component should reflect the reading of inputs. Hint: use light sensor instead of temperature sensor, because you can easily change light sensor reading by block light, but can not change temperature easily. For output, you can use either buzzer or LED bar.
 
 We have prepared sample source code, you can download, or git clone it: _git clone https://github.com/raymondxie/iotws18_ .
 Please read the "README.md" page to understand the roles of each project file.
@@ -77,7 +79,7 @@ Please read the "README.md" page to understand the roles of each project file.
 Change directory to where you just cloned the source code, and run this to install some libraries: _npm install_ 
 
 Use [testWio.js](https://github.com/raymondxie/iotws18/blob/master/testWio.js) as starting point.
-Add some logic to link the "read/stream" with "write" commands. Note that the javascript code needs to have an access_token to indicate which device you are using, you can find your device's access_token in the "View API" tab of Wio App, take that access_token, and update it in "sensor-config.js" file. You can refer next step to find out how to get your access_token.
+Add some logic to link the "read/stream" with "write" commands. Note that the javascript code needs to have an access_token to indicate which device you are using, you can find your device's access_token in the "View API" tab of Wio App, take that access_token, and update it in "sensor-config.js" file. Please refer next step to find out how to get your access_token, and other parameters.
 
 **3. Connection and Configuration**  
 
