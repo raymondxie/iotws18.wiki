@@ -47,11 +47,15 @@ After inputting above fields, you can save it to register that device, and it wi
 
 ## Section B - During Event Setup
 
-1. Make sure the event venue provide a "wired" network drop at IoT Workshop area
+**1. Get a Wired Network drop**
 
-2. Connect a 2.4GHz wifi router to **wired** network drop that the conference shall provide to you, and ensure the WiFi network has **direct internet** connection. We will provide a Netis Router, with SSID/password pre-configured as **oc-iotws/IoTWorkshop** 
+Make sure the event venue provide a "wired" network drop at IoT Workshop area. If not, you need to raise it to event coordinator.
 
-3. Create event account
+**2. Connect Netis Router**
+
+Connect a 2.4GHz WiFi router to **wired** network drop that the conference provided to you, and ensure the WiFi network has **direct internet** connection. We will provide a Netis Router, with SSID/password pre-configured as **oc-iotws/IoTWorkshop** 
+
+**3. Create event account**
 
 You need to download Wio App on iPhone or Android device. We will use a custom server **http://129.150.86.239:8080** to run Wio virtualization server, so please set the "customize server" accordingly. Then you can sign up for an event account, e.g. if the event is in San Francisco, I would create _sf@iot.oracle.com_ with easy 6-letter password, e.g. aaazzz.  If there are many participants, you may create a second account, such as _sf2@iot.oracle.com_.
 
@@ -59,34 +63,42 @@ You need to download Wio App on iPhone or Android device. We will use a custom s
 
 Please follow step 1 and step 2 at [Get Started with Wio Node](http://wiki.seeed.cc/Wio_Node/#get-started) to setup the account. You can try to follow step 3 to add a device to the account, for next step.
 
-4. Add Wio device
+**4. Add Wio device**
 
 When adding new device, write down its serial number as shown in WiFi mode, such as **CD1243** in **Wio_CD1243**, on the Wio device box, you also use that serial number as "Name" when adding device too. So that a participant with that Wio device (and box) knows his device, and can find the name in the event account.
 
 Here is an [add-device video](https://youtu.be/7Ra8fRF3sgY) showing you how to add device to the account and write down the device ID
 
-5. Do a test run, going through the IoT Workshop: 
-[Session Content](https://github.com/raymondxie/iotws18/wiki). 
+**5. Do a test run**
+
+Please go through the IoT Workshop once by yourself, so you know what participants will do during the session.
+Here is the [Session Content](https://github.com/raymondxie/iotws18/wiki). 
 
 ## Section C - Lead Workshop Session
 
-1. Explain the purpose and components of Workshop to participants if needed.
+**1. Add more Wio devices**
 
-2. Wio device setup for each participant in the common event account.
+There will have a Keynote session before the IoT Workshop session actually starts, so you want to add as many Wio devices into the event account as you can, during this time, to make it ready when participants come in. Just follow step B-4 above.
 
-Before the IoT Workshop session starts, you can try to add as many Wio devices into the account as you can, to make it ready when participants come in. Just follow step B-4 above.
+**2. Introduction to workshop**
 
-3. Ask each participant to use Wio app on iPhone or Android, and pick his/her own assigned device in the event account (by the serial number, e.g. **CD1243** in the example above).
+Explain the purpose and components of Workshop to participants, if needed. Please keep it short as you will be busy on other things already. Or just direct participants to [Introduction Page](https://github.com/raymondxie/iotws18/wiki/1.-Introduction) for background information.
 
-4. Facilitate device registration and provision
+**3. Ask participant to start with Wio App**
 
-Please follow this: [Device registration and provision video](https://youtu.be/jts_I6cq18Y)
+Ask each participant to use Wio app on iPhone or Android, and pick his/her own assigned device in the event account (by the serial number, e.g. **CD1243** in the example above). Just follow the detail steps of [Exercises](https://github.com/raymondxie/iotws18/wiki/2.-Exercises)
 
-5. Show the incoming sensor data, and trigger an event
+**4. Facilitate device registration and provision**
+
+When a participant gets to Exercises #3, they need a security provision file to run IoTCS client against backend IoT Cloud Service. Please follow this: [Device registration and provision video](https://youtu.be/jts_I6cq18Y)
+
+**5. Show it works**
+
+After a participant gets his wio-iotcs-client.js running with proper configuration, the client program will send sensor data to IoTCS and Asset Monitoring. You can show the incoming sensor data, and trigger an event on his buzzer, to prove it works!
 
 Please follow this: [IoT Asset Monitor video](https://youtu.be/rEwVGfTPwf8)
 
-
+<!--
 **TODO**
 
 Setup our own device virtualization server - done: http://129.150.86.239:8080
@@ -94,3 +106,4 @@ Setup our own device virtualization server - done: http://129.150.86.239:8080
 Host training (send one participant kit to trainer directly)
 
 Hint: If the Wio App has difficulty in adding a new device, you can try to use [Wio CLI approach](https://github.com/Seeed-Studio/wio-cli), run "wio setup" to add Wio device.
+-->
