@@ -63,7 +63,7 @@ Please follow step 1 and step 2 at [Get Started with Wio Node](http://wiki.seeed
 
 When adding new device, write down its serial number as shown in WiFi mode, such as **CD1243** in **Wio_CD1243**, on the Wio device box, you also use that serial number as "Name" when adding device too. So that a participant with that Wio device (and box) knows his device, and can find the name in the event account.
 
-**TODO** video: add device to the account and write down the device ID
+Here is an [add-device video](https://youtu.be/7Ra8fRF3sgY) showing you how to add device to the account and write down the device ID
 
 5. Do a test run, going through the IoT Workshop: 
 [Session Content](https://github.com/raymondxie/iotws18/wiki). 
