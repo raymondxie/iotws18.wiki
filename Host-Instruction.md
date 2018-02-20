@@ -90,7 +90,7 @@ Ask each participant to use Wio app on iPhone or Android, and pick his/her own a
 
 **4. Facilitate device registration and provision**
 
-When a participant gets to Exercises #3, they need a security provision file to run IoTCS client against backend IoT Cloud Service. Please follow this: [Device registration and provision video](https://youtu.be/jts_I6cq18Y)
+When a participant gets to Exercises #4, they need a security provision file to run IoTCS client against backend IoT Cloud Service. Please follow this: [Device registration and provision video](https://youtu.be/jts_I6cq18Y)
 
 **5. Show it works**
 
