@@ -51,23 +51,30 @@ After inputting above fields, you can save it to register that device, and it wi
 
 2. Connect a 2.4GHz wifi router to **wired** network drop that the conference shall provide to you, and ensure the WiFi network has **direct internet** connection. We will provide a Netis Router, with SSID/password pre-configured as **oc-iotws/IoTWorkshop** 
 
-3. Do a test run, going through the IoT Workshop: 
-[Session Content](https://github.com/raymondxie/iotws18/wiki). You need to download Wio App and create an event account for setting up Wio device, as documented below (Step 2 of section C).
+3. Create event account
 
+You need to download Wio App on iPhone or Android device. We will use a custom server **http://129.150.86.239:8080** to run Wio virtualization server, so please set the "customize server" accordingly. Then you can sign up for an event account, e.g. if the event is in San Francisco, I would create _sf@iot.oracle.com_ with easy 6-letter password, e.g. aaazzz.  If there are many participants, you may create a second account, such as _sf2@iot.oracle.com_.
+
+**TODO** video: create event account
+
+Please follow step 1 and step 2 at [Get Started with Wio Node](http://wiki.seeed.cc/Wio_Node/#get-started) to setup the account. You can try to follow step 3 to add a device to the account, for next step.
+
+4. Add Wio device
+
+When adding new device, write down its serial number as shown in WiFi mode, such as **CD1243** in **Wio_CD1243**, on the Wio device box, you also use that serial number as "Name" when adding device too. So that a participant with that Wio device (and box) knows his device, and can find the name in the event account.
+
+**TODO** video: add device to the account and write down the device ID
+
+5. Do a test run, going through the IoT Workshop: 
+[Session Content](https://github.com/raymondxie/iotws18/wiki). 
 
 ## Section C - Lead Workshop Session
 
 1. Explain the purpose and components of Workshop to participants if needed.
 
-2. Wio device setup for each participant in a common event account.
+2. Wio device setup for each participant in the common event account.
 
-You should have downloaded Wio App on iPhone or Android device. We will use a custom server **http://129.150.86.239:8080** to run Wio virtualization server, so please set the "customize server" accordingly. Then you can sign up for an event account, e.g. if the event is in San Francisco, I would create _sf@iot.oracle.com_ with easy 6-letter password, e.g. aaazzz.  If there are many participants, you may create a second account, such as _sf2@iot.oracle.com_.
-
-Please follow step 1 and step 2 at [Get Started with Wio Node](http://wiki.seeed.cc/Wio_Node/#get-started) to setup the account. You can try to follow step 3 to add a device to the account. However, if the Wio App has difficulty in adding a new device, you can try to use [Wio CLI approach](https://github.com/Seeed-Studio/wio-cli), run "wio setup" to add Wio device.
-
-When adding new device, write down its serial number as shown in WiFi mode, such as **CD1243** in **Wio_CD1243**, on the Wio device box, you also use that serial number as "Name" when adding device too. So that a participant with that Wio device (and box) knows his device, and can find the name in the event account.
-
-**TODO** video: create event account, add device to the account and write down the device ID
+Before the IoT Workshop session starts, you can try to add as many Wio devices into the account as you can, to make it ready when participants come in. Just follow step B-4 above.
 
 3. Ask each participant to use Wio app on iPhone or Android, and pick his/her own assigned device in the event account (by the serial number, e.g. **CD1243** in the example above).
 
@@ -79,9 +86,11 @@ Please follow this: [Device registration and provision video](https://youtu.be/j
 
 Please follow this: [IoT Asset Monitor video](https://youtu.be/rEwVGfTPwf8)
 
+
 **TODO**
 
 Setup our own device virtualization server - done: http://129.150.86.239:8080
 
 Host training (send one participant kit to trainer directly)
 
+Hint: If the Wio App has difficulty in adding a new device, you can try to use [Wio CLI approach](https://github.com/Seeed-Studio/wio-cli), run "wio setup" to add Wio device.
