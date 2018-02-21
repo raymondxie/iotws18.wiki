@@ -20,7 +20,7 @@ Ask Raymond for login credentials.
 
 For general information, please refer to official documentation [IoT Asset Monitor](https://cloud.oracle.com/en_US/iot-asset-monitoring-cloud)
 
-**3. Provision devices**
+**3. Understand Device Registration and Provision**
 
 Understand how to [register a device](https://docs.oracle.com/en/cloud/paas/iot-cloud/iotgs/registering-your-devices.html), and activate device (by running client code the first time with provision secret). Also need to know where to check device activity at [monitor device message](https://docs.oracle.com/en/cloud/paas/iot-cloud/iotgs/managing-device-data-messages.html)
 
@@ -37,7 +37,7 @@ For example, if we are having an Oracle Code event in San Francisco, you can rep
     Activation Code:  dev-101
     Device Name:      Code-SanFrancisco-dev-101
 
-For the location, you can use Google map to find out the latitude and longitude of the conference venue, by right-click on the map, and choose "What's here" on the popup menu, then it will should you the latitude and longitude data.
+For the location, you can use Google map to find out the latitude and longitude of the conference venue, by right-click on the map, and choose "What's here" on the popup menu, then it will should you the latitude and longitude data. Write down the latitude and longitude for your location, as you will need that for each device registration.
 
 After inputting above fields, you can save it to register that device, and it will ask you for a password for encrypting the device provision file to be downloaded. To be consistent, you can just use _[CityName1]_ as the password for all participants, which would be _SanFrancisco1_ if the event is in San Francisco. The password is required later on to run device client code.
 
