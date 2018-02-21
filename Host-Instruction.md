@@ -3,7 +3,7 @@
 **1. Understand Oracle IoTCS**
 
 For Oracle Code events, here is [IoTCS Console](https://oc-129-144-185-165.compute.oraclecloud.com/ui/)
-Ask Raymond (yuhua.xie@oracle.com) for login credentials.
+ where you can manage devices and check IoT messages. Ask Raymond (yuhua.xie@oracle.com) for login credentials.
 
 [IoTCS console UI video](https://youtu.be/FxWI8M4Yr5Q) will show you IoTCS login, Oracle Code IoT App, associated device model, and its message page.
 
@@ -13,8 +13,7 @@ For additional reference, you can read [device model](https://docs.oracle.com/en
 
 We will use IoT Asset Monitor to show charts of incoming sensor data, as well as trigger an event to remote device to perform an action. You need to choose a device to show as an asset, to display that particular device data.
 
-For Oracle Code events, here is [IoT Asset Monitor](https://oc-129-144-185-165.compute.oraclecloud.com/am/)
-Ask Raymond for login credentials.
+For Oracle Code events, here is [IoT Asset Monitor](https://oc-129-144-185-165.compute.oraclecloud.com/am/), where you can show sensor readings on chart, and trigger device action. Ask Raymond for login credentials.
 
 [IoT Asset Monitor video](https://youtu.be/rEwVGfTPwf8) will show you IoTAM login, navigation, create asset and pick asset device, check sensor tab, and general tab.
 
