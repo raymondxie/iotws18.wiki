@@ -1,3 +1,6 @@
+
+**This page is for host instructor of IoT Workshop, outlining the preparation and actual hosting tasks** 
+
 ## Section A - Preparation Before the Event
 
 **1. Understand Oracle IoTCS**
