@@ -55,9 +55,10 @@ Connect a 2.4GHz WiFi router to **wired** network drop that the conference provi
 
 **3. Create event account**
 
-You need to download Wio App on iPhone or Android device. We will use a custom server **http://129.150.86.239:8080** to run Wio virtualization server, so please set the "customize server" accordingly. Then you can sign up for an event account, e.g. if the event is in San Francisco, I would create _sf@iot.oracle.com_ with easy 6-letter password, e.g. aaazzz.  If there are many participants, you may create a second account, such as _sf2@iot.oracle.com_.
+You need to download Wio App on iPhone or Android device. We will use a custom server **http://129.150.86.239:8080** to run Wio virtualization server, so please set the "customize server" accordingly. Then you can sign up for an event account, e.g. if the event is in San Francisco, I would create _sf@iot.oracle.com_ with easy 6-letter password, e.g. aaaaaa.  If there are many participants, you may create 
+ second or third account, such as _sf2@iot.oracle.com_ and so on.
 
-**TODO** video: create event account
+Here is an [creating event account video](https://youtu.be/TxWC8mYFYaY) showing you how to create event account for holding Wio devices for all the participants, so we have a common place to register and use devices for this workshop session.
 
 Please follow step 1 and step 2 at [Get Started with Wio Node](http://wiki.seeed.cc/Wio_Node/#get-started) to setup the account. You can try to follow step 3 to add a device to the account, for next step.
 
@@ -65,7 +66,7 @@ Please follow step 1 and step 2 at [Get Started with Wio Node](http://wiki.seeed
 
 When adding new device, write down its serial number as shown in WiFi mode, such as **CD1243** in **Wio_CD1243**, on the Wio device box, you also use that serial number as "Name" when adding device too. So that a participant with that Wio device (and box) knows his device, and can find the name in the event account.
 
-Here is an [add-device video](https://youtu.be/7Ra8fRF3sgY) showing you how to add device to the account and write down the device ID
+Here is an [adding-devices video](https://youtu.be/7Ra8fRF3sgY) showing you how to add device to the account and write down the device ID.
 
 **5. Do a test run**
 
