@@ -73,11 +73,17 @@ Here is an [adding-devices video](https://youtu.be/7Ra8fRF3sgY) showing you how 
 Please go through the IoT Workshop once by yourself, so you know what participants will do during the session.
 Here is the [Session Content](https://github.com/raymondxie/iotws18/wiki). 
 
+**6. Add more Wio devices**
+
+If you still have time after running through the workshop session content, please repeat step B.4, add more devices to the account, and write down the serial number on the box. This is a time-consuming step that you need to prepare the devices for all participants one by one. Do as much as you can today!
+
+If you get to about 20 devices in one account, you may want to create second account, and add further devices in second account, in this case, you also mark which account you added the device to when you write down the serial number on the box, so that participant knows which account to login to find the device.
+
 ## Section C - Lead Workshop Session
 
 **1. Add more Wio devices**
 
-There will have a Keynote session before the IoT Workshop session actually starts, so you want to add as many Wio devices into the event account as you can, during this time, to make it ready when participants come in. Just follow step B-4 above.
+There will have a Keynote session before the IoT Workshop session actually starts, so you want to add as many Wio devices into the event account as you can at this time, to make it ready when participants come in. Just follow step B-4 above.
 
 **2. Introduction to workshop**
 
