@@ -2,16 +2,14 @@
 
 **1. Understand Oracle IoTCS**
 
-Understand [device model](https://docs.oracle.com/en/cloud/paas/iot-cloud/iotgs/creating-and-managing-device-models.html), [IoT application](https://docs.oracle.com/en/cloud/paas/iot-cloud/iotgs/creating-and-managing-applications.html), and how device connecting to IoTCS. Reference documentation: [Understanding Oracle IoTCS ](https://docs.oracle.com/en/cloud/paas/iot-cloud/iotgs/understanding-oracle-iot-cloud-service1.html)
-
 For Oracle Code events, here is [IoTCS Console](https://oc-129-144-185-165.compute.oraclecloud.com/ui/)
 Ask Raymond (yuhua.xie@oracle.com) for login credentials.
 
 [IoTCS console UI video](https://youtu.be/FxWI8M4Yr5Q) will show you IoTCS login, Oracle Code IoT App, associated device model, and its message page.
 
-**2. Get to know IoT Asset Monitor**
+For additional reference, you can read [device model](https://docs.oracle.com/en/cloud/paas/iot-cloud/iotgs/creating-and-managing-device-models.html), [IoT application](https://docs.oracle.com/en/cloud/paas/iot-cloud/iotgs/creating-and-managing-applications.html), and how device connecting to IoTCS, and more documentation: [Understanding Oracle IoTCS ](https://docs.oracle.com/en/cloud/paas/iot-cloud/iotgs/understanding-oracle-iot-cloud-service1.html)
 
-For general information, please refer to official documentation [IoT Asset Monitor](https://cloud.oracle.com/en_US/iot-asset-monitoring-cloud)
+**2. Get to know IoT Asset Monitor**
 
 We will use IoT Asset Monitor to show charts of incoming sensor data, as well as trigger an event to remote device to perform an action. You need to choose a device to show as an asset, to display that particular device data.
 
@@ -20,6 +18,7 @@ Ask Raymond for login credentials.
 
 [IoT Asset Monitor video](https://youtu.be/rEwVGfTPwf8) will show you IoTAM login, navigation, create asset and pick asset device, check sensor tab, and general tab.
 
+For general information, please refer to official documentation [IoT Asset Monitor](https://cloud.oracle.com/en_US/iot-asset-monitoring-cloud)
 
 **3. Provision devices**
 
@@ -90,13 +89,13 @@ Ask each participant to use Wio app on iPhone or Android, and pick his/her own a
 
 **4. Facilitate device registration and provision**
 
-When a participant gets to Exercises #4, they need a security provision file to run IoTCS client against backend IoT Cloud Service. Please follow this: [Device registration and provision video](https://youtu.be/jts_I6cq18Y)
+When a participant gets to Exercises #4, they need a security provision file to run IoTCS client against backend IoT Cloud Service. Please follow step A.3, and this video: [Device registration and provision video](https://youtu.be/jts_I6cq18Y)
 
 **5. Show it works**
 
 After a participant gets his wio-iotcs-client.js running with proper configuration, the client program will send sensor data to IoTCS and Asset Monitoring. You can show the incoming sensor data, and trigger an event on his buzzer, to prove it works!
 
-Please follow this: [IoT Asset Monitor video](https://youtu.be/rEwVGfTPwf8)
+Please follow A.2 and this video: [IoT Asset Monitor video](https://youtu.be/rEwVGfTPwf8). Show the "Sensors" tab - chart page, and "Info" tab - buzzer control page.
 
 <!--
 **TODO**
