@@ -54,7 +54,13 @@ Make sure the event venue provide a "wired" network drop at IoT Workshop area. I
 
 **2. Connect Netis Router**
 
-Connect a 2.4GHz WiFi router to **wired** network drop that the conference provided to you, and ensure the WiFi network has **direct internet** connection. We will provide a Netis Router, with SSID/password pre-configured as **oc-iotws/IoTWorkshop** 
+We will provide a Netis Router, with SSID pre-configured as **oc-iotws** (ask Raymond for password).
+
+![Netis Router](https://github.com/raymondxie/iotws18/blob/master/images/netis.jpg)
+
+Connect the **wired** network drop provided by conference to the WAN port of Netis router, and ensure the WiFi network **oc-iotws** has **direct internet** connection, meaning no passcode is required, nor any acceptance of terms. Wio Node device does not have interface to accept terms of service or input passcode. 
+
+The WiFi network is dedicated for Wio Node device connection to Internet. Please do not use this WiFi network for other purpose, to avoid network connection slowdown.
 
 **3. Create event account**
 
@@ -67,7 +73,13 @@ Please follow step 1 and step 2 at [Get Started with Wio Node](http://wiki.seeed
 
 **4. Add Wio device**
 
+We will follow the similar sequence number _[Seq#]_ approach used for registering device in IoTCS. 
+
+When adding a new device to Wio Virtualization server, you can use the **dev-[Seq#]** as the device name, and also write down that  **dev-[Seq#]** on the Wio Node box. So that a participant with that Wio device (and box) knows his device, and can find the name in the event account.
+
+<!--
 When adding new device, write down its serial number as shown in WiFi mode, such as **CD1243** in **Wio_CD1243**, on the Wio device box, you also use that serial number as "Name" when adding device too. So that a participant with that Wio device (and box) knows his device, and can find the name in the event account.
+-->
 
 Here is an [adding-devices video](https://youtu.be/7Ra8fRF3sgY) showing you how to add device to the account and write down the device ID.
 
