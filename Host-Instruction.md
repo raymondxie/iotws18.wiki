@@ -105,7 +105,7 @@ There will have a Keynote session before the IoT Workshop session actually start
 You will hand out a device kit for each participant, with Wio Node device marked **dev-[Seq#]**. Get participant's email, and send the following information to his/her email:
 
     a. instruction link to this IoT Workshop content
-    b. provision file with the same **dev-[Seq#].csv**, and file password
+    b. provision file with the same "dev-[Seq#].csv", and file password
     c. information to use $500 credit to sign up Oracle Cloud to try out
 
 That way, if participants have further questions after the IoT Workshop, they have your email to do follow-up; or we can follow up with them if necessary.
