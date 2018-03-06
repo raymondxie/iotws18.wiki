@@ -96,9 +96,19 @@ If you get to about 20 devices in one account, you may want to create second acc
 
 ## Section C - Lead Workshop Session
 
-**1. Add more Wio devices**
+**0. Add more Wio devices**
 
 There will have a Keynote session before the IoT Workshop session actually starts, so you want to add as many Wio devices into the event account as you can at this time, to make it ready when participants come in. Just follow step B-4 above.
+
+**1. Give out materials**
+
+You will hand out a device kit for each participant, with Wio Node device marked **dev-[Seq#]**. Get participant's email, and send the following information to his/her email:
+
+    a. instruction link to this IoT Workshop content
+    b. Oracle IoTCS provision file with the same **dev-[Seq#].csv**, and provision file password
+    c. information to use $500 credit to sign up Oracle Cloud to try out
+
+That way, if participants have further questions after the IoT Workshop, they have your email to do follow-up; or we can follow up with them if necessary.
 
 **2. Introduction to workshop**
 
