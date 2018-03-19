@@ -90,7 +90,7 @@ Here is the [Session Content](https://github.com/raymondxie/iotws18/wiki).
 
 **6. Add more Wio devices**
 
-If you still have time after running through the workshop session content, please repeat step B.4, add more devices to the account, and write down the serial number on the box. This is a time-consuming step that you need to prepare the devices for all participants one by one. Do as much as you can today!
+If you still have time after running through the workshop session content, please repeat step B.4, add more devices to the account, and write down the sequence number/device name **dev-[Seq#]** on the box. This is a time-consuming step that you need to prepare the devices for all participants one by one. Do as much as you can today!
 
 If you get to about 20 devices in one account, you may want to create second account, and add further devices in second account, in this case, you also mark which account you added the device to when you write down the serial number on the box, so that participant knows which account to login to find the device.
 
@@ -134,6 +134,6 @@ Please follow A.2 and this video: [IoT Asset Monitor video](https://youtu.be/rEw
 Setup our own device virtualization server - done: http://129.150.86.239:8080
 
 Host training (send one participant kit to trainer directly)
+-->
 
 Hint: If the Wio App has difficulty in adding a new device, you can try to use [Wio CLI approach](https://github.com/Seeed-Studio/wio-cli), run "wio setup" to add Wio device.
--->
