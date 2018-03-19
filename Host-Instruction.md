@@ -134,6 +134,6 @@ Please follow A.2 and this video: [IoT Asset Monitor video](https://youtu.be/rEw
 Setup our own device virtualization server - done: http://129.150.86.239:8080
 
 Host training (send one participant kit to trainer directly)
--->
 
 Hint: If the Wio App has difficulty in adding a new device, you can try to use [Wio CLI approach](https://github.com/Seeed-Studio/wio-cli), run "wio setup" to add Wio device.
+-->
