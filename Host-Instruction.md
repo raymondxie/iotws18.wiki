@@ -106,7 +106,7 @@ You will hand out a device kit for each participant, with Wio Node device marked
 
     a. instruction link to this IoT Workshop content
     b. provision file with the same "dev-[Seq#].csv", and file password
-    c. information to use $500 credit to sign up Oracle Cloud to try out
+    c. information about $300 credit to sign up Oracle Cloud to try out on Oracle Code website: https://developer.oracle.com/code
 
 That way, if participants have further questions after the IoT Workshop, they have your email to do follow-up; or we can follow up with them if necessary.
 
